@@ -1,0 +1,35 @@
+{
+  "Video": "../Shared/media/startup.mp4",
+  "ProcessPathContains": "OpenAI.Codex_",
+  "ProcessNames": [
+    "ChatGPT",
+    "Codex"
+  ],
+  "HoldAt": 6.95,
+  "TransitionStart": 7.35,
+  "TransitionEnd": 8,
+  "MaxWaitSeconds": 60,
+  "Volume": 1,
+  "PlayerWidth": 2560,
+  "PlayerHeight": 1438,
+  "MatchClientToPlayer": false,
+  "ScreenFrames": [
+    {
+      "X": 0,
+      "Width": 1,
+      "Y": 0,
+      "Height": 1,
+      "Time": 7.35
+    },
+    {
+      "X": 0,
+      "Width": 1,
+      "Y": 0,
+      "Height": 1,
+      "Time": 8
+    }
+  ],
+  "DisplayName": "Start-Codex-Prome-Store",
+  "LoopVideo": "../Shared/media/loop.mp4",
+  "LoopOpacity": 0
+}
